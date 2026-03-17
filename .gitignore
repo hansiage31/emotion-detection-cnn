@@ -1,0 +1,6 @@
+images/
+emotion_model.h5
+__pycache__/
+git add .
+git commit -m "Updated README and gitignore"
+git push
